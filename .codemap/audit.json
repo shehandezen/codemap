@@ -1,0 +1,474 @@
+{
+  "totals": {
+    "files": 41,
+    "symbols": 179,
+    "edges": 393,
+    "findings": 51
+  },
+  "byCategory": {
+    "DEAD_CODE": 2,
+    "ISSUE": 1,
+    "SEMANTIC_CLONE": 48
+  },
+  "findings": [
+    {
+      "id": "dead:src/domain/analysis/cycles.ts#topologicalOrderLeavesFirst",
+      "targetId": "src/domain/analysis/cycles.ts#topologicalOrderLeavesFirst",
+      "category": "DEAD_CODE",
+      "severity": "MEDIUM",
+      "title": "Unreachable function: topologicalOrderLeavesFirst",
+      "detail": "src/domain/analysis/cycles.ts#topologicalOrderLeavesFirst is not reachable from any production entry point, route handler, or test.",
+      "source": "STATIC"
+    },
+    {
+      "id": "dead:src/domain/analysis/graph-builder.ts#getInNeighbors",
+      "targetId": "src/domain/analysis/graph-builder.ts#getInNeighbors",
+      "category": "DEAD_CODE",
+      "severity": "MEDIUM",
+      "title": "Unreachable function: getInNeighbors",
+      "detail": "src/domain/analysis/graph-builder.ts#getInNeighbors is not reachable from any production entry point, route handler, or test.",
+      "source": "STATIC"
+    },
+    {
+      "id": "llm:issue:src/adapters/git/git-cli.adapter.ts#collectGitCli:0",
+      "targetId": "src/adapters/git/git-cli.adapter.ts#collectGitCli",
+      "category": "ISSUE",
+      "severity": "LOW",
+      "title": "SilentCatch: src/adapters/git/git-cli.adapter.ts#collectGitCli",
+      "detail": "Catch block swallows all errors silently and returns an empty map, hiding potential git execution failures.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/cli/main.ts#createGeminiLimiterFromFlags<->src/cli/main.ts#createAiAdaptersFromFlags",
+      "targetId": "src/cli/main.ts#createGeminiLimiterFromFlags",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (91.1%): createGeminiLimiterFromFlags <-> createAiAdaptersFromFlags",
+      "detail": "src/cli/main.ts#createGeminiLimiterFromFlags and src/cli/main.ts#createAiAdaptersFromFlags share 91.1% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/extractor/edge-extractor.ts#findEnclosingSymbolId<->src/adapters/extractor/edge-extractor.ts#resolveDeclarationSymbolId",
+      "targetId": "src/adapters/extractor/edge-extractor.ts#findEnclosingSymbolId",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (92.3%): findEnclosingSymbolId <-> resolveDeclarationSymbolId",
+      "detail": "src/adapters/extractor/edge-extractor.ts#findEnclosingSymbolId and src/adapters/extractor/edge-extractor.ts#resolveDeclarationSymbolId share 92.3% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/extractor/edge-extractor.ts#extractEdgesFromFile<->src/adapters/extractor/framework-rules.ts#nextJsRouterRule",
+      "targetId": "src/adapters/extractor/edge-extractor.ts#extractEdgesFromFile",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (90.7%): extractEdgesFromFile <-> nextJsRouterRule",
+      "detail": "src/adapters/extractor/edge-extractor.ts#extractEdgesFromFile and src/adapters/extractor/framework-rules.ts#nextJsRouterRule share 90.7% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/extractor/edge-extractor.ts#extractEdgesFromFile<->src/adapters/extractor/framework-rules.ts#decoratorControllerRule",
+      "targetId": "src/adapters/extractor/edge-extractor.ts#extractEdgesFromFile",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (91.1%): extractEdgesFromFile <-> decoratorControllerRule",
+      "detail": "src/adapters/extractor/edge-extractor.ts#extractEdgesFromFile and src/adapters/extractor/framework-rules.ts#decoratorControllerRule share 91.1% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/extractor/edge-extractor.ts#extractEdgesFromFile<->src/adapters/extractor/symbol-walker.ts#extractSymbolsFromFile",
+      "targetId": "src/adapters/extractor/edge-extractor.ts#extractEdgesFromFile",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (90.8%): extractEdgesFromFile <-> extractSymbolsFromFile",
+      "detail": "src/adapters/extractor/edge-extractor.ts#extractEdgesFromFile and src/adapters/extractor/symbol-walker.ts#extractSymbolsFromFile share 90.8% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/extractor/edge-extractor.ts#isTestFilePathFromId<->src/adapters/extractor/path-utils.ts#isTestFilePath",
+      "targetId": "src/adapters/extractor/edge-extractor.ts#isTestFilePathFromId",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (90.4%): isTestFilePathFromId <-> isTestFilePath",
+      "detail": "src/adapters/extractor/edge-extractor.ts#isTestFilePathFromId and src/adapters/extractor/path-utils.ts#isTestFilePath share 90.4% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/extractor/framework-rules.ts#nextJsRouterRule<->src/adapters/extractor/framework-rules.ts#decoratorControllerRule",
+      "targetId": "src/adapters/extractor/framework-rules.ts#nextJsRouterRule",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (94.1%): nextJsRouterRule <-> decoratorControllerRule",
+      "detail": "src/adapters/extractor/framework-rules.ts#nextJsRouterRule and src/adapters/extractor/framework-rules.ts#decoratorControllerRule share 94.1% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/extractor/path-utils.ts#isIgnoredFile<->src/adapters/extractor/path-utils.ts#isTestFilePath",
+      "targetId": "src/adapters/extractor/path-utils.ts#isIgnoredFile",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (90.7%): isIgnoredFile <-> isTestFilePath",
+      "detail": "src/adapters/extractor/path-utils.ts#isIgnoredFile and src/adapters/extractor/path-utils.ts#isTestFilePath share 90.7% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/extractor/path-utils.ts#isIgnoredFile<->src/adapters/extractor/path-utils.ts#isEntryPointPath",
+      "targetId": "src/adapters/extractor/path-utils.ts#isIgnoredFile",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (91.5%): isIgnoredFile <-> isEntryPointPath",
+      "detail": "src/adapters/extractor/path-utils.ts#isIgnoredFile and src/adapters/extractor/path-utils.ts#isEntryPointPath share 91.5% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/extractor/path-utils.ts#isTestFilePath<->src/adapters/extractor/path-utils.ts#isEntryPointPath",
+      "targetId": "src/adapters/extractor/path-utils.ts#isTestFilePath",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (92.6%): isTestFilePath <-> isEntryPointPath",
+      "detail": "src/adapters/extractor/path-utils.ts#isTestFilePath and src/adapters/extractor/path-utils.ts#isEntryPointPath share 92.6% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/extractor/signature-printer.ts#printFunctionSignature<->src/adapters/extractor/signature-printer.ts#printVariableFunctionSignature",
+      "targetId": "src/adapters/extractor/signature-printer.ts#printFunctionSignature",
+      "category": "SEMANTIC_CLONE",
+      "severity": "HIGH",
+      "title": "Semantic clone (96.3%): printFunctionSignature <-> printVariableFunctionSignature",
+      "detail": "src/adapters/extractor/signature-printer.ts#printFunctionSignature and src/adapters/extractor/signature-printer.ts#printVariableFunctionSignature share 96.3% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/extractor/signature-printer.ts#printFunctionSignature<->src/adapters/extractor/signature-printer.ts#printClassSignature",
+      "targetId": "src/adapters/extractor/signature-printer.ts#printFunctionSignature",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (90.1%): printFunctionSignature <-> printClassSignature",
+      "detail": "src/adapters/extractor/signature-printer.ts#printFunctionSignature and src/adapters/extractor/signature-printer.ts#printClassSignature share 90.1% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/extractor/signature-printer.ts#printInterfaceSignature<->src/adapters/extractor/signature-printer.ts#printTypeAliasSignature",
+      "targetId": "src/adapters/extractor/signature-printer.ts#printInterfaceSignature",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (91.4%): printInterfaceSignature <-> printTypeAliasSignature",
+      "detail": "src/adapters/extractor/signature-printer.ts#printInterfaceSignature and src/adapters/extractor/signature-printer.ts#printTypeAliasSignature share 91.4% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/extractor/signature-printer.ts#printInterfaceSignature<->src/adapters/extractor/signature-printer.ts#printVariableValueSignature",
+      "targetId": "src/adapters/extractor/signature-printer.ts#printInterfaceSignature",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (90.5%): printInterfaceSignature <-> printVariableValueSignature",
+      "detail": "src/adapters/extractor/signature-printer.ts#printInterfaceSignature and src/adapters/extractor/signature-printer.ts#printVariableValueSignature share 90.5% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/extractor/signature-printer.ts#printTypeAliasSignature<->src/adapters/extractor/signature-printer.ts#printVariableValueSignature",
+      "targetId": "src/adapters/extractor/signature-printer.ts#printTypeAliasSignature",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (93.7%): printTypeAliasSignature <-> printVariableValueSignature",
+      "detail": "src/adapters/extractor/signature-printer.ts#printTypeAliasSignature and src/adapters/extractor/signature-printer.ts#printVariableValueSignature share 93.7% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/extractor/symbol-walker.ts#extractSymbolsFromFile<->src/adapters/extractor/ts-morph.adapter.ts#extractFromProject",
+      "targetId": "src/adapters/extractor/symbol-walker.ts#extractSymbolsFromFile",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (92.1%): extractSymbolsFromFile <-> extractFromProject",
+      "detail": "src/adapters/extractor/symbol-walker.ts#extractSymbolsFromFile and src/adapters/extractor/ts-morph.adapter.ts#extractFromProject share 92.1% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/extractor/ts-morph.adapter.ts#extractFromProject<->src/adapters/extractor/ts-morph.adapter.ts#extractTsMorph",
+      "targetId": "src/adapters/extractor/ts-morph.adapter.ts#extractFromProject",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (92.7%): extractFromProject <-> extractTsMorph",
+      "detail": "src/adapters/extractor/ts-morph.adapter.ts#extractFromProject and src/adapters/extractor/ts-morph.adapter.ts#extractTsMorph share 92.7% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/llm/gemini-embedder.adapter.ts#createGeminiEmbedder<->src/adapters/llm/gemini.adapter.ts#createGeminiDistiller",
+      "targetId": "src/adapters/llm/gemini-embedder.adapter.ts#createGeminiEmbedder",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (90.5%): createGeminiEmbedder <-> createGeminiDistiller",
+      "detail": "src/adapters/llm/gemini-embedder.adapter.ts#createGeminiEmbedder and src/adapters/llm/gemini.adapter.ts#createGeminiDistiller share 90.5% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/llm/gemini-embedder.adapter.ts#createGeminiEmbedder<->src/adapters/llm/gemini.adapter.ts#createGeminiBatchDistiller",
+      "targetId": "src/adapters/llm/gemini-embedder.adapter.ts#createGeminiEmbedder",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (92.7%): createGeminiEmbedder <-> createGeminiBatchDistiller",
+      "detail": "src/adapters/llm/gemini-embedder.adapter.ts#createGeminiEmbedder and src/adapters/llm/gemini.adapter.ts#createGeminiBatchDistiller share 92.7% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/llm/gemini-embedder.adapter.ts#createGeminiEmbedder<->src/adapters/llm/ollama-embedder.adapter.ts#createOllamaEmbedder",
+      "targetId": "src/adapters/llm/gemini-embedder.adapter.ts#createGeminiEmbedder",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (94.8%): createGeminiEmbedder <-> createOllamaEmbedder",
+      "detail": "src/adapters/llm/gemini-embedder.adapter.ts#createGeminiEmbedder and src/adapters/llm/ollama-embedder.adapter.ts#createOllamaEmbedder share 94.8% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/llm/gemini-embedder.adapter.ts#createGeminiEmbedder<->src/adapters/llm/spec-auditor.adapter.ts#createGeminiSpecAuditor",
+      "targetId": "src/adapters/llm/gemini-embedder.adapter.ts#createGeminiEmbedder",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (91.3%): createGeminiEmbedder <-> createGeminiSpecAuditor",
+      "detail": "src/adapters/llm/gemini-embedder.adapter.ts#createGeminiEmbedder and src/adapters/llm/spec-auditor.adapter.ts#createGeminiSpecAuditor share 91.3% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/llm/gemini.adapter.ts#callGeminiGenerate<->src/adapters/llm/gemini.adapter.ts#createGeminiDistiller",
+      "targetId": "src/adapters/llm/gemini.adapter.ts#callGeminiGenerate",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (90.3%): callGeminiGenerate <-> createGeminiDistiller",
+      "detail": "src/adapters/llm/gemini.adapter.ts#callGeminiGenerate and src/adapters/llm/gemini.adapter.ts#createGeminiDistiller share 90.3% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/llm/gemini.adapter.ts#callGeminiGenerate<->src/adapters/llm/spec-auditor.adapter.ts#createGeminiSpecAuditor",
+      "targetId": "src/adapters/llm/gemini.adapter.ts#callGeminiGenerate",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (91.3%): callGeminiGenerate <-> createGeminiSpecAuditor",
+      "detail": "src/adapters/llm/gemini.adapter.ts#callGeminiGenerate and src/adapters/llm/spec-auditor.adapter.ts#createGeminiSpecAuditor share 91.3% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/llm/gemini.adapter.ts#createGeminiDistiller<->src/adapters/llm/gemini.adapter.ts#createGeminiBatchDistiller",
+      "targetId": "src/adapters/llm/gemini.adapter.ts#createGeminiDistiller",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (93.4%): createGeminiDistiller <-> createGeminiBatchDistiller",
+      "detail": "src/adapters/llm/gemini.adapter.ts#createGeminiDistiller and src/adapters/llm/gemini.adapter.ts#createGeminiBatchDistiller share 93.4% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/llm/gemini.adapter.ts#createGeminiDistiller<->src/adapters/llm/ollama.adapter.ts#createOllamaDistiller",
+      "targetId": "src/adapters/llm/gemini.adapter.ts#createGeminiDistiller",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (92.4%): createGeminiDistiller <-> createOllamaDistiller",
+      "detail": "src/adapters/llm/gemini.adapter.ts#createGeminiDistiller and src/adapters/llm/ollama.adapter.ts#createOllamaDistiller share 92.4% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/llm/gemini.adapter.ts#createGeminiDistiller<->src/adapters/llm/openai-compat.adapter.ts#createOpenAiCompatDistiller",
+      "targetId": "src/adapters/llm/gemini.adapter.ts#createGeminiDistiller",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (92.1%): createGeminiDistiller <-> createOpenAiCompatDistiller",
+      "detail": "src/adapters/llm/gemini.adapter.ts#createGeminiDistiller and src/adapters/llm/openai-compat.adapter.ts#createOpenAiCompatDistiller share 92.1% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/llm/gemini.adapter.ts#createGeminiDistiller<->src/adapters/llm/spec-auditor.adapter.ts#createGeminiSpecAuditor",
+      "targetId": "src/adapters/llm/gemini.adapter.ts#createGeminiDistiller",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (91.3%): createGeminiDistiller <-> createGeminiSpecAuditor",
+      "detail": "src/adapters/llm/gemini.adapter.ts#createGeminiDistiller and src/adapters/llm/spec-auditor.adapter.ts#createGeminiSpecAuditor share 91.3% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/llm/gemini.adapter.ts#buildBatchUserPrompt<->src/domain/distill/prompt.ts#buildDistillUserPrompt",
+      "targetId": "src/adapters/llm/gemini.adapter.ts#buildBatchUserPrompt",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (91.2%): buildBatchUserPrompt <-> buildDistillUserPrompt",
+      "detail": "src/adapters/llm/gemini.adapter.ts#buildBatchUserPrompt and src/domain/distill/prompt.ts#buildDistillUserPrompt share 91.2% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/llm/gemini.adapter.ts#createGeminiBatchDistiller<->src/adapters/llm/ollama-embedder.adapter.ts#createOllamaEmbedder",
+      "targetId": "src/adapters/llm/gemini.adapter.ts#createGeminiBatchDistiller",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (91.8%): createGeminiBatchDistiller <-> createOllamaEmbedder",
+      "detail": "src/adapters/llm/gemini.adapter.ts#createGeminiBatchDistiller and src/adapters/llm/ollama-embedder.adapter.ts#createOllamaEmbedder share 91.8% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/llm/ollama-embedder.adapter.ts#createOllamaEmbedder<->src/adapters/llm/ollama.adapter.ts#createOllamaDistiller",
+      "targetId": "src/adapters/llm/ollama-embedder.adapter.ts#createOllamaEmbedder",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (92.1%): createOllamaEmbedder <-> createOllamaDistiller",
+      "detail": "src/adapters/llm/ollama-embedder.adapter.ts#createOllamaEmbedder and src/adapters/llm/ollama.adapter.ts#createOllamaDistiller share 92.1% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/llm/ollama-embedder.adapter.ts#createOllamaEmbedder<->src/adapters/llm/openai-compat.adapter.ts#createOpenAiCompatDistiller",
+      "targetId": "src/adapters/llm/ollama-embedder.adapter.ts#createOllamaEmbedder",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (90.7%): createOllamaEmbedder <-> createOpenAiCompatDistiller",
+      "detail": "src/adapters/llm/ollama-embedder.adapter.ts#createOllamaEmbedder and src/adapters/llm/openai-compat.adapter.ts#createOpenAiCompatDistiller share 90.7% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/llm/ollama-embedder.adapter.ts#createOllamaEmbedder<->src/adapters/llm/spec-auditor.adapter.ts#createOllamaSpecAuditor",
+      "targetId": "src/adapters/llm/ollama-embedder.adapter.ts#createOllamaEmbedder",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (91.7%): createOllamaEmbedder <-> createOllamaSpecAuditor",
+      "detail": "src/adapters/llm/ollama-embedder.adapter.ts#createOllamaEmbedder and src/adapters/llm/spec-auditor.adapter.ts#createOllamaSpecAuditor share 91.7% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/llm/ollama.adapter.ts#createOllamaDistiller<->src/adapters/llm/openai-compat.adapter.ts#createOpenAiCompatDistiller",
+      "targetId": "src/adapters/llm/ollama.adapter.ts#createOllamaDistiller",
+      "category": "SEMANTIC_CLONE",
+      "severity": "HIGH",
+      "title": "Semantic clone (97.5%): createOllamaDistiller <-> createOpenAiCompatDistiller",
+      "detail": "src/adapters/llm/ollama.adapter.ts#createOllamaDistiller and src/adapters/llm/openai-compat.adapter.ts#createOpenAiCompatDistiller share 97.5% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/llm/ollama.adapter.ts#createOllamaDistiller<->src/adapters/llm/spec-auditor.adapter.ts#createOllamaSpecAuditor",
+      "targetId": "src/adapters/llm/ollama.adapter.ts#createOllamaDistiller",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (92.4%): createOllamaDistiller <-> createOllamaSpecAuditor",
+      "detail": "src/adapters/llm/ollama.adapter.ts#createOllamaDistiller and src/adapters/llm/spec-auditor.adapter.ts#createOllamaSpecAuditor share 92.4% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/llm/openai-compat.adapter.ts#createOpenAiCompatDistiller<->src/adapters/llm/spec-auditor.adapter.ts#createOllamaSpecAuditor",
+      "targetId": "src/adapters/llm/openai-compat.adapter.ts#createOpenAiCompatDistiller",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (90.6%): createOpenAiCompatDistiller <-> createOllamaSpecAuditor",
+      "detail": "src/adapters/llm/openai-compat.adapter.ts#createOpenAiCompatDistiller and src/adapters/llm/spec-auditor.adapter.ts#createOllamaSpecAuditor share 90.6% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/llm/rate-limiter.ts#GeminiRateLimiter.currentMinuteTokens<->src/adapters/llm/rate-limiter.ts#GeminiRateLimiter.currentTenMinSpend",
+      "targetId": "src/adapters/llm/rate-limiter.ts#GeminiRateLimiter.currentMinuteTokens",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (92.9%): GeminiRateLimiter.currentMinuteTokens <-> GeminiRateLimiter.currentTenMinSpend",
+      "detail": "src/adapters/llm/rate-limiter.ts#GeminiRateLimiter.currentMinuteTokens and src/adapters/llm/rate-limiter.ts#GeminiRateLimiter.currentTenMinSpend share 92.9% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/llm/rate-limiter.ts#GeminiRateLimiter.acquire<->src/adapters/llm/rate-limiter.ts#GeminiRateLimiter.execute",
+      "targetId": "src/adapters/llm/rate-limiter.ts#GeminiRateLimiter.acquire",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (91.2%): GeminiRateLimiter.acquire <-> GeminiRateLimiter.execute",
+      "detail": "src/adapters/llm/rate-limiter.ts#GeminiRateLimiter.acquire and src/adapters/llm/rate-limiter.ts#GeminiRateLimiter.execute share 91.2% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/adapters/llm/spec-auditor.adapter.ts#createGeminiSpecAuditor<->src/adapters/llm/spec-auditor.adapter.ts#createOllamaSpecAuditor",
+      "targetId": "src/adapters/llm/spec-auditor.adapter.ts#createGeminiSpecAuditor",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (95.4%): createGeminiSpecAuditor <-> createOllamaSpecAuditor",
+      "detail": "src/adapters/llm/spec-auditor.adapter.ts#createGeminiSpecAuditor and src/adapters/llm/spec-auditor.adapter.ts#createOllamaSpecAuditor share 95.4% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/domain/analysis/abandonment.ts#analyzeAbandonment<->src/domain/analysis/reachability.ts#analyzeReachability",
+      "targetId": "src/domain/analysis/abandonment.ts#analyzeAbandonment",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (90.0%): analyzeAbandonment <-> analyzeReachability",
+      "detail": "src/domain/analysis/abandonment.ts#analyzeAbandonment and src/domain/analysis/reachability.ts#analyzeReachability share 90.0% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/domain/analysis/boundaries.ts#extractFilePath<->src/domain/analysis/cycles.ts#formatFileLabel",
+      "targetId": "src/domain/analysis/boundaries.ts#extractFilePath",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (92.7%): extractFilePath <-> formatFileLabel",
+      "detail": "src/domain/analysis/boundaries.ts#extractFilePath and src/domain/analysis/cycles.ts#formatFileLabel share 92.7% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/domain/analysis/cycles.ts#findStronglyConnectedComponents<->src/domain/analysis/cycles.ts#topologicalOrderLeavesFirst",
+      "targetId": "src/domain/analysis/cycles.ts#findStronglyConnectedComponents",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (90.2%): findStronglyConnectedComponents <-> topologicalOrderLeavesFirst",
+      "detail": "src/domain/analysis/cycles.ts#findStronglyConnectedComponents and src/domain/analysis/cycles.ts#topologicalOrderLeavesFirst share 90.2% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/domain/analysis/cycles.ts#findStronglyConnectedComponents<->src/domain/analysis/cycles.ts#computeTopologicalWaves",
+      "targetId": "src/domain/analysis/cycles.ts#findStronglyConnectedComponents",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (90.1%): findStronglyConnectedComponents <-> computeTopologicalWaves",
+      "detail": "src/domain/analysis/cycles.ts#findStronglyConnectedComponents and src/domain/analysis/cycles.ts#computeTopologicalWaves share 90.1% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/domain/analysis/cycles.ts#topologicalOrderLeavesFirst<->src/domain/analysis/cycles.ts#computeTopologicalWaves",
+      "targetId": "src/domain/analysis/cycles.ts#topologicalOrderLeavesFirst",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (93.4%): topologicalOrderLeavesFirst <-> computeTopologicalWaves",
+      "detail": "src/domain/analysis/cycles.ts#topologicalOrderLeavesFirst and src/domain/analysis/cycles.ts#computeTopologicalWaves share 93.4% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/domain/analysis/graph-builder.ts#getOutNeighbors<->src/domain/analysis/graph-builder.ts#getInNeighbors",
+      "targetId": "src/domain/analysis/graph-builder.ts#getOutNeighbors",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (94.8%): getOutNeighbors <-> getInNeighbors",
+      "detail": "src/domain/analysis/graph-builder.ts#getOutNeighbors and src/domain/analysis/graph-builder.ts#getInNeighbors share 94.8% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/domain/distill/prompt.ts#buildDistillUserPrompt<->src/domain/distill/spec-audit.ts#buildSpecAuditUserPrompt",
+      "targetId": "src/domain/distill/prompt.ts#buildDistillUserPrompt",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (91.8%): buildDistillUserPrompt <-> buildSpecAuditUserPrompt",
+      "detail": "src/domain/distill/prompt.ts#buildDistillUserPrompt and src/domain/distill/spec-audit.ts#buildSpecAuditUserPrompt share 91.8% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/domain/distill/prompt.ts#parseDistillResponse<->src/domain/distill/spec-audit.ts#parseSpecAuditResponse",
+      "targetId": "src/domain/distill/prompt.ts#parseDistillResponse",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (94.3%): parseDistillResponse <-> parseSpecAuditResponse",
+      "detail": "src/domain/distill/prompt.ts#parseDistillResponse and src/domain/distill/spec-audit.ts#parseSpecAuditResponse share 94.3% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/domain/renderers/codemap-md.ts#renderCodemapMarkdown<->src/domain/renderers/codemap-md.ts#renderModuleBlock",
+      "targetId": "src/domain/renderers/codemap-md.ts#renderCodemapMarkdown",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (92.7%): renderCodemapMarkdown <-> renderModuleBlock",
+      "detail": "src/domain/renderers/codemap-md.ts#renderCodemapMarkdown and src/domain/renderers/codemap-md.ts#renderModuleBlock share 92.7% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    },
+    {
+      "id": "clone:src/domain/renderers/codemap-md.ts#renderCodemapMarkdown<->src/domain/renderers/mermaid.ts#renderArchitectureMermaid",
+      "targetId": "src/domain/renderers/codemap-md.ts#renderCodemapMarkdown",
+      "category": "SEMANTIC_CLONE",
+      "severity": "MEDIUM",
+      "title": "Semantic clone (91.2%): renderCodemapMarkdown <-> renderArchitectureMermaid",
+      "detail": "src/domain/renderers/codemap-md.ts#renderCodemapMarkdown and src/domain/renderers/mermaid.ts#renderArchitectureMermaid share 91.2% semantic similarity in intent/pseudocode. Candidate for consolidation.",
+      "source": "LLM"
+    }
+  ]
+}

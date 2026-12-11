@@ -1,0 +1,13 @@
+flowchart TD
+  n_src_adapters["src/adapters"]
+  n_src_cli["src/cli"]
+  n_src_domain["src/domain"]
+  n_src_pipeline["src/pipeline"]
+  n_src_ports["src/ports"]
+  n_src_adapters --> n_src_domain
+  n_src_cli --> n_src_adapters
+  n_src_cli --> n_src_domain
+  n_src_cli --> n_src_pipeline
+  n_src_domain --> n_src_adapters
+  n_src_pipeline --> n_src_adapters
+  n_src_pipeline --> n_src_domain

@@ -1,0 +1,18 @@
+{
+  "rules": [
+    {
+      "name": "Hexagonal Domain Purity",
+      "from": "src/domain/**",
+      "disallow": ["src/adapters/**", "src/pipeline/**", "src/cli/**"],
+      "edgeTypes": ["IMPORTS_RUNTIME", "CALLS", "REFERENCES"],
+      "severity": "HIGH"
+    },
+    {
+      "name": "Ports Must Not Depend on Adapters",
+      "from": "src/ports/**",
+      "disallow": ["src/adapters/**", "src/pipeline/**", "src/cli/**"],
+      "edgeTypes": ["IMPORTS_RUNTIME", "IMPORTS_TYPE"],
+      "severity": "HIGH"
+    }
+  ]
+}
